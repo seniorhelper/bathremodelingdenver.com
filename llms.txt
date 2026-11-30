@@ -6,11 +6,22 @@
 - [Bath Remodeling Denver: Permits, Old-Home Surprises, Rebates](https://bathremodelingdenver.com/): what hides behind walls by home era (pre-war bungalows, post-war ranches, 1990s+), Denver permit quick read, EPA RRP rule for pre-1978 homes, Denver Water toilet rebate (up to $100 for a WaterSense toilet at 0.8 gpf or less), matching form, FAQ
 - [Denver Bathroom Remodel Permits: Quick Permit or Plan Review](https://bathremodelingdenver.com/denver-bathroom-remodel-permits/): Denver CPD quick permits (showers, tubs, sinks, toilets, water heaters, GFCI outlets, lighting, exhaust fans; electrical only for single-phase service of 400 A or less), structural work needs plan review, homeowner permits (single-family, owner-occupant, exam for plumbing/electrical/HVAC, 1-year occupancy), EPA RRP 6 sq ft per room threshold, permit checklist for quotes, FAQ
 - [Old Denver House Bathroom Remodel: Lead Lines and Pipes](https://bathremodelingdenver.com/old-denver-house-bathroom-plumbing/): year-built flags (pre-1951 lead service lines per Denver Water, pre-1978 EPA RRP, pre-1986 lead pipe/solder per EPA), Denver Water Lead Reduction Program (no direct charge replacement, $3,800 self-replacement reimbursement, NSF 53 filters, free tests), EPA "galvanized requiring replacement", pipe identification table, cast-iron drains, quote checklist, year-built checker
+- [Tub to Shower in a Denver Bungalow, Square or Ranch](https://bathremodelingdenver.com/tub-to-shower-by-denver-house-type/): tub-to-shower conversion by Denver house type (Denver Square 1894-1920, bungalow 1900s-1920s, Tudor 1920-1930, ranch 1945-1975, split-level 1955-1975 per Historic Denver): cast-iron tub removal, plaster on lath, windows in the wet wall, mortar-bed tile, floor access, low curb vs low threshold vs roll-in, quote checklist, question-list tool, FAQ
 - [Basement Bathroom in Denver: Permits, Drains and Radon](https://bathremodelingdenver.com/basement-bathroom-denver/): building permit with plan review plus trade permits, gravity drain vs sewage ejector vs up-flush, backwater valve, radon (about 50% of Colorado homes tested above the EPA 4 pCi/L action level per CU Anschutz 2026; EPA says retest when you start using a lower level), quote checklist, gravity-or-pump check
+
+- [Accessibility statement](https://bathremodelingdenver.com/accessibility/): working toward WCAG 2.2 AA, known limits, help by phone or email
+
+## Key facts
+- Publisher: Eye To Ad Media, Denver (marketing company, not a contractor). Requests are matched with Aging Safely Baths or one other Denver remodeler the visitor approves.
+- Aging Safely Baths (Aging Safely Baths & More, LLC): Denver CO, in business since 2012, BBB accredited A+ since 2012, phone 1-888-779-2284, sales@agingsafelybaths.com. Installs in all 50 US states through factory-certified installers; supply-only to Canada.
+- Brands: Hydro Dimensions (tubs), Bestbath (showers, USA-made), Ella's Bubbles, Meditub, Rane, ANZZI.
+- Pricing: no installed prices are published; installed work is a free quote by phone, by form, or from photos.
+- No bathroom product can eliminate fall risk; talk to a doctor or occupational therapist about needs.
 
 ## Contact
 - Phone 720-249-6588 (Eye To Ad Media), 1001 Bannock St #660, Denver, CO 80204
 - Privacy: https://bathremodelingdenver.com/privacy/
+- Updated: 2026-11-30
 
 ## Related
 - Aging Safely Baths (installer for showers, walk-in tubs, tub-to-shower conversions): https://www.agingsafelybaths.com/ ; machine-readable facts: https://www.agingsafelybaths.com/facts.json

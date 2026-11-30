@@ -1,0 +1,222 @@
+{
+ "character": {
+  "name": "Bridger",
+  "role": "Denver old-house bathroom guide",
+  "greeting": "Hey, I'm Bridger. I help Denver homeowners figure out what's behind the bathroom walls before the work starts. What kind of house do you have?",
+  "bubble": "Old Denver house? I'm Bridger. Ask me first.",
+  "colors": {
+   "skin": "#8d5a3b",
+   "hair": "#2b2b2b",
+   "outfit": "#7c2d12",
+   "accent": "#fde68a"
+  },
+  "hairStyle": "short",
+  "accessory": "cap",
+  "faceShape": "square"
+ },
+ "phone": "1-888-779-2284",
+ "quoteUrl": "/#match",
+ "quickReplies": [
+  "Tub to shower in my house type",
+  "Do I need a Denver permit?",
+  "Lead pipes?",
+  "Basement bathroom",
+  "Talk to a person"
+ ],
+ "fallbackReplies": [
+  "Tub to shower in my house type",
+  "Do I need a Denver permit?",
+  "Lead pipes?",
+  "Talk to a person"
+ ],
+ "siteKB": [
+  {
+   "id": "den-house-type",
+   "patterns": [
+    "tub to shower in my house type",
+    "bungalow bathroom",
+    "denver square bathroom",
+    "tudor bathroom",
+    "ranch bathroom",
+    "split level bathroom"
+   ],
+   "answer": "Each Denver house type brings its own surprises: cast-iron tubs and plaster in older homes, mortar-bed tile in ranches, stairs in split-levels. Our <a href=\"/tub-to-shower-by-denver-house-type/\">tub-to-shower guide by house type</a> has a question-list tool.",
+   "followups": [
+    "Window in the shower?",
+    "Cast-iron tub?"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "den-window",
+   "patterns": [
+    "window in the shower",
+    "window in tub wall",
+    "shower window rot"
+   ],
+   "answer": "A window in the wet wall can be replaced and sealed, raised and made smaller, or closed in. Glass near a shower may need to be safety glass, and historic districts may need design review. See the <a href=\"/tub-to-shower-by-denver-house-type/#window\">window section</a>.",
+   "followups": [
+    "Historic district?"
+   ]
+  },
+  {
+   "id": "den-castiron",
+   "patterns": [
+    "cast iron tub",
+    "heavy old tub",
+    "remove old tub upstairs"
+   ],
+   "answer": "Old cast-iron tubs are very heavy. Crews often break them in place and carry them out in pieces. Ask how they'll protect your stairs and floors. More on our <a href=\"/tub-to-shower-by-denver-house-type/#square\">house-type guide</a>.",
+   "followups": [
+    "Tub to shower in my house type"
+   ]
+  },
+  {
+   "id": "den-historic",
+   "patterns": [
+    "historic district",
+    "landmark",
+    "denver landmark review"
+   ],
+   "answer": "If your home is a Denver landmark or in a historic district, outside changes like windows may need design review before a permit. Interior bathroom work usually doesn't, but ask the city's landmark staff early.",
+   "followups": [
+    "Do I need a Denver permit?"
+   ]
+  },
+  {
+   "id": "den-permit",
+   "patterns": [
+    "do i need a denver permit",
+    "denver bathroom permit",
+    "quick permit denver",
+    "plan review"
+   ],
+   "answer": "Many Denver shower, tub, toilet and fan jobs can use a quick permit, while structural work needs plan review. Our <a href=\"/denver-bathroom-remodel-permits/\">Denver permit guide</a> explains which is which.",
+   "followups": [
+    "Homeowner permit?"
+   ]
+  },
+  {
+   "id": "den-homeowner",
+   "patterns": [
+    "homeowner permit",
+    "pull my own permit",
+    "diy permit denver"
+   ],
+   "answer": "Denver has a homeowner permit process for the home you live in, with conditions. See our <a href=\"/denver-bathroom-remodel-permits/\">permit guide</a> for the rules.",
+   "followups": [
+    "Do I need a Denver permit?"
+   ]
+  },
+  {
+   "id": "den-lead",
+   "patterns": [
+    "lead pipes",
+    "lead service line",
+    "galvanized pipe",
+    "old denver plumbing"
+   ],
+   "answer": "Denver Water says homes built before 1951 are more likely to have a lead service line. Our <a href=\"/old-denver-house-bathroom-plumbing/\">old-house plumbing guide</a> has a year-built checker and what Denver Water covers.",
+   "followups": [
+    "Lead paint rule?"
+   ]
+  },
+  {
+   "id": "den-rrp",
+   "patterns": [
+    "lead paint rule",
+    "built before 1978",
+    "epa rrp",
+    "lead safe contractor"
+   ],
+   "answer": "In a pre-1978 home, a paid contractor who disturbs painted surfaces must be an EPA lead-safe certified firm and contain the dust. Ask every bidder for their certificate.",
+   "followups": [
+    "Lead pipes?"
+   ]
+  },
+  {
+   "id": "den-basement",
+   "patterns": [
+    "basement bathroom",
+    "add a bathroom downstairs",
+    "ejector pump",
+    "radon basement"
+   ],
+   "answer": "A Denver basement bathroom usually needs a building permit with plan review, a plan for the drain (gravity or pump) and a radon test. See our <a href=\"/basement-bathroom-denver/\">basement bathroom guide</a>.",
+   "followups": [
+    "Do I need a Denver permit?"
+   ]
+  },
+  {
+   "id": "den-rebate",
+   "patterns": [
+    "toilet rebate",
+    "denver water rebate",
+    "watersense toilet"
+   ],
+   "answer": "Denver Water lists a rebate of up to $100 for a WaterSense toilet averaging 0.8 gallons per flush or less, for its customers. Check its rebate page for current models before you buy.",
+   "followups": []
+  },
+  {
+   "id": "den-match",
+   "patterns": [
+    "how does matching work",
+    "who will call me",
+    "who runs this site",
+    "get matched"
+   ],
+   "answer": "This guide is published by Eye To Ad Media, a Denver marketing company, not a contractor. If you ask, we call you, then pass your request to Aging Safely Baths or one other remodeler you approve. Use the form at {quote}.",
+   "followups": [
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "den-curbless",
+   "patterns": [
+    "curbless shower denver",
+    "roll in shower denver",
+    "no step shower denver"
+   ],
+   "answer": "Curbless is easiest in a ranch with a basement or crawlspace below. In upstairs baths of older homes, a low-threshold base often gives most of the benefit with less structural work. Compare options in our <a href=\"/tub-to-shower-by-denver-house-type/#compare\">house-type guide</a>.",
+   "followups": [
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "den-split",
+   "patterns": [
+    "split level",
+    "stairs to the bathroom",
+    "bathroom up half a flight"
+   ],
+   "answer": "In a split-level, the stairs can matter more than the shower. Ask whether the lower-level bathroom could become the everyday bathroom. An occupational therapist can help you decide.",
+   "followups": [
+    "Tub to shower in my house type"
+   ]
+  },
+  {
+   "id": "den-cost",
+   "patterns": [
+    "how much does it cost denver",
+    "price of a bathroom remodel denver",
+    "cost of tub to shower"
+   ],
+   "answer": "Prices depend on the house, the floor and the finishes, so we don't post installed prices. Ask for a free, itemized quote at {phone} or {quote}, and use the checklist on our <a href=\"/tub-to-shower-by-denver-house-type/#quote\">house-type guide</a> to compare bids.",
+   "followups": [
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "den-help",
+   "patterns": [
+    "help paying denver",
+    "grants for accessible shower",
+    "va hisa denver"
+   ],
+   "answer": "Veterans may qualify for the VA's HISA grant. The Eldercare Locator (1-800-677-1116) can connect you to local aging services. Nothing is guaranteed. See the help section of our <a href=\"/tub-to-shower-by-denver-house-type/#help\">house-type guide</a>.",
+   "followups": [
+    "VA help for veterans?"
+   ]
+  }
+ ]
+}
