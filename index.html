@@ -154,7 +154,7 @@ th{background:#fdf0e1}
     <form id="quote" novalidate data-phone="720-249-6588">
       <div class="two">
         <div><label class="f" for="name">Your name</label><input id="name" name="name" autocomplete="name" required maxlength="80"></div>
-        <div><label class="f" for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required pattern="[0-9()+.\- ]{10,20}" maxlength="20"></div>
+        <div><label class="f" for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required pattern="[0-9\(\)\+\.\- ]{10,20}" maxlength="20"></div>
         <div><label class="f" for="zip">ZIP code</label><input id="zip" name="zip" inputmode="numeric" required pattern="80[0-9]{3}" maxlength="5" title="A Colorado ZIP starting with 80"></div>
         <div><label class="f" for="built">When was the house built?</label><select id="built" name="year_built"><option>Before 1940</option><option>1940 to 1977</option><option>1978 to 1999</option><option>2000 or later</option><option selected>Not sure</option></select></div>
       </div>
